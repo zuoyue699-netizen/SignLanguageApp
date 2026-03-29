@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+    <meta charset="UTF-8">
+    <title>扁嘴e的AI手语翻译局</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>✨ 扁嘴e的 AI 手语翻译局 ✨</h1>
+    <input type="text" id="myInput" placeholder="输入你想翻译的中文">
+    <button type="button" onclick="startTranslate()">AI 生成手语</button>
+    <div id="result_box">等待翻译...</div>
+    <div id="video_player_box" style="margin-top: 30px;"></div>
+    <div class="camera-box" style="margin-top: 20px;">
+        <video id="videoElement" autoplay style="border: 2px solid pink; border-radius: 10px;"></video>
+        <br>
+        <button type="button" id="startBtn" style="margin-top: 10px;">开启摄像头</button>
+    </div>
+    
+    <div style="margin-top: 20px;">
+        <button type="button" id="captureBtn" style="padding: 10px 20px; background-color: #ff69b4; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 16px;">截取画面并让AI看</button>
+    </div>
+    
+    <canvas id="myCanvas" style="display:none;"></canvas>
+    
+    <!-- 极其重要：加一个专门用来显示 AI 视觉识别结果的框框 -->
+    <div id="ai_vision_result" style="margin-top: 20px; font-size: 20px; color: #ff1493; font-weight: bold; border: 2px dashed pink; padding: 10px; display: none; max-width: 600px; margin-left: auto; margin-right: auto; background-color: white; border-radius: 10px;">
+        AI的眼睛还没看照片呢...
+    </div>
+
+    <!-- 极其重要的黑板：用来展示所有的历史记录 -->
+    <div style="margin-top: 40px; text-align: center;">
+        <button type="button" id="loadHistoryBtn" style="padding: 10px 20px; background-color: #87ceeb; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 16px;">
+            翻看我的手语日记
+        </button>
+        
+        <!-- 这里是真正的黑板，一开始是空的 -->
+        <ul id="history_list_box" style="list-style: none; padding: 0; max-width: 600px; margin: 20px auto; text-align: left; font-size: 18px;">
+        </ul>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

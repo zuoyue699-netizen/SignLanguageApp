@@ -1,0 +1,13 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+    background-color: #fdf5e6;
+}
+h1 { color: #ff69b4; }
+#result_box {
+    margin-top: 20px;
+    color: #ff1493;
+    font-size: 20px;
+    font-weight: bold;
+}

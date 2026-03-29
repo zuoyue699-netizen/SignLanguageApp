@@ -1,0 +1,4 @@
+{"messages": [{"role": "user", "content": "请把这句话翻译成手语结构：今天天气真好"}, {"role": "assistant", "content": "今天 天气 好 真"}]}
+{"messages": [{"role": "user", "content": "请把这句话翻译成手语结构：我想喝一杯热牛奶"}, {"role": "assistant", "content": "我 热 牛奶 一杯 喝 想"}]}
+{"messages": [{"role": "user", "content": "请把这句话翻译成手语结构：你去哪里了"}, {"role": "assistant", "content": "你 去 哪里 完毕"}]}
+{"messages": [{"role": "user", "content": "请把这句话翻译成手语结构：林哥好帅"}, {"role": "assistant", "content": "林哥 帅 极了"}]}
